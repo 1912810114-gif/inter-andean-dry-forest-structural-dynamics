@@ -9,7 +9,7 @@
 ## Overview
 This repository provides the complete, FAIR-compliant analytical workflow (Python and R) and processed datasets supporting the manuscript:
 
-> **Gomez Ccochachi, Y. Y., et al. (2026).** *Upscaling decadal structural degradation in Vachellia macracantha-dominated inter-Andean dry forests using Sentinel-2, machine learning, and spatial GAMs.* Universidad Nacional Autónoma de Huanta
+> **Gomez Ccochachi, Y. Y., et al. (2026).** *Code and Sources: Upscaling decadal structural degradation in Vachellia macracantha-dominated inter-Andean dry forests using Sentinel-2, machine learning, and spatial GAMs.* Universidad Nacional Autónoma de Huanta. DOI: 10.5281/zenodo.24987235
 
 We integrate 2024 field dendrometric plots (n = 15, 30x30 m), dry-season harmonized Sentinel-2 L2A time series (2016–2025), Gray-Level Co-occurrence Matrix (GLCM) textures, ALOS AW3D30 v4.1 topography, regularized machine learning models (SVR-RBF, Random Forest, XGBoost), pixel-wise non-parametric trend testing (Theil-Sen slope and Mann-Kendall test), and spatially explicit ecological modeling (Gamma-log GLMs, REML spatial GAMs with `te(X, Y)` Moran's $I$ control, and bootstrapped Quantile Regression). All spatial layers are standardized to **WGS 84 / UTM Zone 18S (`EPSG:32718`)** at **10 m spatial resolution**.
 
